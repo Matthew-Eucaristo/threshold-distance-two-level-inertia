@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/threshold-distance-two-level-inertia). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # Positive Distance Eigenvalues of Two-Level Threshold Graphs
 
 Complete analytic resolution of **Conjecture `conj:h2`** (the $h = 2$ case of Problem 1) from Dionatan R. Schmidt and Fernando C. Tura, *The inertia of the distance matrix of threshold graphs* ([arXiv:2612.02794](https://arxiv.org/abs/2612.02794), December 2026).
